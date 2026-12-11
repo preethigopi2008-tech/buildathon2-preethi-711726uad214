@@ -13,6 +13,8 @@ if st.button("Calculate my BMI"):
     st.write(f"{name}, your BMI is {bmi:.1f}")
 
     
+    
+    
     if bmi < 18.5:
         category, tip = "Underweight", "Add healthy calories: nuts, milk, eggs."
         st.warning(f"{name}, your BMI is {bmi:.1f}: {category}")
